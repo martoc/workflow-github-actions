@@ -63,7 +63,7 @@ on:
 
 jobs:
   publish:
-    uses: martoc/workflow-github-actions/.github/workflows/publish.yml@main
+    uses: martoc/workflow-github-actions/.github/workflows/publish.yml@v1
     permissions:
       contents: write
 ```
@@ -87,7 +87,7 @@ These have been replaced with the single `publish.yml` reusable workflow.
 1. **Make-based workflow** - Initialisation and validation are now performed via `make init`
    and `make validate` instead of inline commands
 2. **Single workflow** - All previous workflows consolidated into `publish.yml`
-3. **Updated checkout action** - Uses `actions/checkout@v6`
+3. **Updated checkout action** - Uses `actions/checkout@v7`
 
 ### Migration Steps
 
