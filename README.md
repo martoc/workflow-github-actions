@@ -26,7 +26,7 @@ jobs:
   publish:
     permissions:
       contents: write
-    uses: martoc/workflow-github-actions/.github/workflows/publish.yml@v0
+    uses: martoc/workflow-github-actions/.github/workflows/publish.yml@v1
 ```
 
 ## Prerequisites
